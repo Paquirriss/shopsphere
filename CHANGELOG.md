@@ -9,3 +9,7 @@
 - Created payment management.
 - Added initial development data.
 - Added SQL validation queries.
+
+## [0.2.0] - Documentación
+
+- Cambio de documentación
