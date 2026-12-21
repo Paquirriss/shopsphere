@@ -170,13 +170,3 @@ Datos ficticios para pruebas locales y práctica SQL sobre las 8 tablas (cliente
 > Solo para desarrollo y pruebas; no usar en producción.
 
 ---
-
-## 8. Evolución y mejoras planificadas
-
-* Automatización de migraciones con **Flyway**.
-* Reserva y liberación de inventario en checkout.
-* Transacciones explícitas en flujos multi-tabla.
-* Auditoría de clientes y órdenes.
-* Ciclo de vida de pagos más detallado.
-* Optimización de consultas con `EXPLAIN` y `EXPLAIN ANALYZE`.
-* Pruebas automatizadas de integridad.
