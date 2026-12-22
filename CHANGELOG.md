@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.0](https://github.com/Paquirriss/shopsphere/compare/v1.1.0...v1.2.0) (2026-12-22)
+
+
+### Features
+
+* consultar datos de suppliers ([0eb9033](https://github.com/Paquirriss/shopsphere/commit/0eb90334dc796707e60d6d9b4d836d5460ea8135))
+* consultar datos de suppliers ([edabb8e](https://github.com/Paquirriss/shopsphere/commit/edabb8e9f2c64b4e109f6accf210abd7613d4be5))
+
 ## [1.1.0](https://github.com/Paquirriss/shopsphere/compare/v1.0.0...v1.1.0) (2026-12-22)
 
 
