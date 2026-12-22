@@ -1,0 +1,16 @@
+INSERT INTO suppliers (company_name,
+                       email,
+                       phone,
+                       country_code)
+VALUES ('TechNova Components', 'contact@technova.example', '+1-415-555-0101', 'US'),
+       ('Distribuidora del Norte', 'ventas@distrinorte.example', '+52-81-5555-0102', 'MX'),
+       ('Global Electronics Ltd', 'sales@globalelectronics.example', '+44-20-5555-0103', 'GB'),
+       ('Asia Supply Co', 'info@asiasupply.example', '+81-3-5555-0104', 'JP'),
+       ('EuroPack Solutions', 'contact@europack.example', '+49-30-5555-0105', 'DE'),
+       ('Brasil Tech Imports', 'vendas@brasiltech.example', '+55-11-5555-0106', 'BR'),
+       ('Andes Manufacturing', 'sales@andesmanufacturing.example', '+57-1-5555-0107', 'CO'),
+       ('Pacific Home Goods', 'hello@pacifichome.example', '+61-2-5555-0108', 'AU'),
+       ('Northstar Logistics', 'operations@northstar.example', '+1-212-555-0109', 'US'),
+       ('Iberia Wholesale', 'pedidos@iberiawholesale.example', '+34-91-555-0110', 'ES'),
+       ('Seoul Industrial Parts', 'sales@seoulparts.example', '+82-2-5555-0111', 'KR'),
+       ('Maple Leaf Trading', 'info@mapleleaftrading.example', '+1-416-555-0112', 'CA');
