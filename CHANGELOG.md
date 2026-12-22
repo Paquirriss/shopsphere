@@ -1,0 +1,16 @@
+# Changelog
+
+## 1.0.0 (2026-12-22)
+
+
+### Features
+
+* add initial database validation queries ([80afe50](https://github.com/Paquirriss/shopsphere/commit/80afe50cc80adac7f98ff9afcea846f32dcbc861))
+* add reference and development seed data ([eceed06](https://github.com/Paquirriss/shopsphere/commit/eceed061a547ef3d69011614fc0b5717de5c1d91))
+* consulta toda la tabla customer ([29d3b79](https://github.com/Paquirriss/shopsphere/commit/29d3b79c1c30178e17a88fc5aec1567218439c44))
+* consultar datos clientes ([307c2fa](https://github.com/Paquirriss/shopsphere/commit/307c2fa5d4d76a86340c54b4ff3d87a6f8443e16))
+* consultar datos clientes con alias ([f9082e2](https://github.com/Paquirriss/shopsphere/commit/f9082e2dc86070ccd5f3dfac02b94d1e22612a12))
+* create customer and address tables ([4af108f](https://github.com/Paquirriss/shopsphere/commit/4af108f758140a5e08a284a67a21b1c84f083554))
+* create orders and order items tables ([445d53e](https://github.com/Paquirriss/shopsphere/commit/445d53eb3946681180bd7065d3da3c38b4160639))
+* create payment table ([f8c197a](https://github.com/Paquirriss/shopsphere/commit/f8c197a100f4ef288feecfb37d27113ef7201e27))
+* create product catalog and inventory tables ([bffe647](https://github.com/Paquirriss/shopsphere/commit/bffe64732d58c0485e7d86f47c6334dc40c435d3))
