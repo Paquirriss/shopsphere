@@ -1,0 +1,1 @@
+select concat(customers.first_name, " ", customers.last_name) AS nombre_completo,
