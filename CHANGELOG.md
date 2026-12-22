@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.0](https://github.com/Paquirriss/shopsphere/compare/v1.0.0...v1.1.0) (2026-12-22)
+
+
+### Features
+
+* crear semilla incial de suppliers ([649bbf9](https://github.com/Paquirriss/shopsphere/commit/649bbf9e2a0d52f47869749b15ddb19353945f37))
+* crear tabla suppliers ([a746aac](https://github.com/Paquirriss/shopsphere/commit/a746aacc2c448c925b159fb79cf71914fcc7eaec))
+
 ## 1.0.0 (2026-12-22)
 
 
