@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.0](https://github.com/Paquirriss/shopsphere/compare/v1.3.0...v1.4.0) (2026-12-29)
+
+
+### Features
+
+* alter de tabla supplier ([04a4395](https://github.com/Paquirriss/shopsphere/commit/04a4395564cb449b04904873946977989b7763ca))
+* alter de tabla supplier ([27f143f](https://github.com/Paquirriss/shopsphere/commit/27f143fe92673bfc3b60f2505b4a1ea789ebb5cf))
+
 ## [1.3.0](https://github.com/Paquirriss/shopsphere/compare/v1.2.0...v1.3.0) (2026-12-29)
 
 
