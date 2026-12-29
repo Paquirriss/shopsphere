@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.0](https://github.com/Paquirriss/shopsphere/compare/v1.4.0...v1.5.0) (2026-12-29)
+
+
+### Features
+
+* add query for top 3 delivered orders over 300 ([#17](https://github.com/Paquirriss/shopsphere/issues/17)) ([ba38c49](https://github.com/Paquirriss/shopsphere/commit/ba38c4991385d5188911333121fbc7560278fa2f))
+
 ## [1.4.0](https://github.com/Paquirriss/shopsphere/compare/v1.3.0...v1.4.0) (2026-12-29)
 
 ### Features
