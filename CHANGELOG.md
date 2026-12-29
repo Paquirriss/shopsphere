@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.0](https://github.com/Paquirriss/shopsphere/compare/v1.5.0...v1.6.0) (2026-12-29)
+
+
+### Features
+
+* add expanded test dataset for all tables in V004 ([6b09a1e](https://github.com/Paquirriss/shopsphere/commit/6b09a1e45e493d5a07c110fb98ead0d1e09380fc))
+
 ## [1.5.0](https://github.com/Paquirriss/shopsphere/compare/v1.4.0...v1.5.0) (2026-12-29)
 
 
