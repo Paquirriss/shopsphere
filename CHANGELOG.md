@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.0](https://github.com/Paquirriss/shopsphere/compare/v1.2.0...v1.3.0) (2026-12-29)
+
+
+### Features
+
+* consultas de ordenes ([1c8462d](https://github.com/Paquirriss/shopsphere/commit/1c8462d6671bc579eb419741bb81663fdcae09fa))
+* consultas de ordenes ([6c67916](https://github.com/Paquirriss/shopsphere/commit/6c679162316637e5f825d1d73b57b497334dfd3b))
+
 ## [1.2.0](https://github.com/Paquirriss/shopsphere/compare/v1.1.0...v1.2.0) (2026-12-22)
 
 
