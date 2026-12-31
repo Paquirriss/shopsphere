@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.0](https://github.com/Paquirriss/shopsphere/compare/v1.6.0...v1.7.0) (2026-12-31)
+
+
+### Features
+
+* add supplier products ([#21](https://github.com/Paquirriss/shopsphere/issues/21)) ([9077587](https://github.com/Paquirriss/shopsphere/commit/9077587b9019ec70e3c6988edd2c19f870ffd5da))
+
 ## [1.6.0](https://github.com/Paquirriss/shopsphere/compare/v1.5.0...v1.6.0) (2026-12-29)
 
 ### Features
