@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.8.0](https://github.com/Paquirriss/shopsphere/compare/v1.7.0...v1.8.0) (2026-12-31)
+
+
+### Features
+
+* add query to fetch mid-range active orders ([6ac0398](https://github.com/Paquirriss/shopsphere/commit/6ac03985fbed6f3d309aedb7b69fb7ab0545b298))
+* business queries ([72c51d2](https://github.com/Paquirriss/shopsphere/commit/72c51d265e1619f16d1986b34e5f3eb11afeeda7))
+* get get_customers_after_id_100 ([09c3f4b](https://github.com/Paquirriss/shopsphere/commit/09c3f4bd8128630130e957cba36d6388b67ac584))
+* get get_customers_after_id_100 query ([f337bf5](https://github.com/Paquirriss/shopsphere/commit/f337bf57009758ac7eb2aa97ce63f978223bc455))
+* op_5_non_cancelled_value_orders query ([def5f86](https://github.com/Paquirriss/shopsphere/commit/def5f860bc44f5dba2d96739ddf1964d0a348cf6))
+
 ## [1.7.0](https://github.com/Paquirriss/shopsphere/compare/v1.6.0...v1.7.0) (2026-12-31)
 
 
